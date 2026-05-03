@@ -72,6 +72,22 @@ h1 {
   border: 1px solid #eee;
   border-radius: 6px;
   background: #fafafa;
+  will-change: transform, opacity;
+}
+
+.todo-item.removed {
+  animation: .5s removing ease forwards;
+}
+
+@keyframes removing {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
 }
 
 .todo-item input[type='checkbox'] {
